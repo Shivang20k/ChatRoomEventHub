@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Seminar Chat – Login</title>
+  <meta name="description" content="Join the Advanced Vibe Coding seminar chat room.">
+  <link rel="stylesheet" href="/css/style.css">
+</head>
+<body class="login-page">
+
+  <div class="login-card" id="loginCard">
+    <!-- Header -->
+    <div class="login-header">
+      <div class="logo">💬</div>
+      <h1>Seminar Chat</h1>
+      <p>EVENT HUB - Seminar Room – Join the conversation</p>
+    </div>
+
+    <!-- Tabs -->
+    <div class="tab-bar">
+      <button class="tab active" id="tabLogin">Sign In</button>
+      <button class="tab" id="tabRegister">Create Account</button>
+    </div>
+
+    <!-- Login Form -->
+    <form id="loginForm" class="auth-form active" autocomplete="off">
+      <div class="form-group">
+        <label for="loginEmail">Email</label>
+        <input type="email" id="loginEmail" placeholder="you@seminar.com" required>
+      </div>
+      <div class="form-group">
+        <label for="loginPassword">Password</label>
+        <input type="password" id="loginPassword" placeholder="Enter password" required>
+      </div>
+      <button type="submit" class="btn-primary" id="loginBtn">Sign In</button>
+    </form>
+
+    <!-- Register Form -->
+    <form id="registerForm" class="auth-form" autocomplete="off">
+      <div class="form-group">
+        <label for="regEmail">Email</label>
+        <input type="email" id="regEmail" placeholder="you@seminar.com" required>
+      </div>
+      <div class="form-group">
+        <label for="regPassword">Password</label>
+        <input type="password" id="regPassword" placeholder="Create password" required minlength="4">
+      </div>
+      <div class="form-group">
+        <label for="regRole">Role</label>
+        <select id="regRole">
+          <option value="GUEST">Guest</option>
+          <option value="HOST">Host (Admin)</option>
+        </select>
+      </div>
+      <button type="submit" class="btn-primary" id="regBtn">Create Account</button>
+    </form>
+  </div>
+
+  <!-- Toast -->
+  <div id="toast" class="toast"></div>
+
+  <script src="/js/auth.js"></script>
+</body>
+</html>

@@ -1,0 +1,29 @@
+# Compiled output
+target/
+
+# Maven Wrapper - Ignore everything in .mvn except the wrapper properties
+.mvn/*
+!.mvn/wrapper/
+.mvn/wrapper/*
+!.mvn/wrapper/maven-wrapper.properties
+.mvn/wrapper/maven-wrapper.jar
+
+# Ignore full Maven distributions if they were accidentally placed there
+.mvn/apache-maven-*/
+
+# Local Database files
+data/
+*.mv.db
+*.trace.db
+
+# IDE settings
+.idea/
+*.iml
+.vscode/
+.project
+.classpath
+.settings/
+
+# OS generated files
+.DS_Store
+Thumbs.db
